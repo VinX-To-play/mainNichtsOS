@@ -11,10 +11,18 @@
         ];
       };
       gamescopeSession.enable = true;
+      extest.enable = true;
+      remotePlay.openFirewall = true;
+      extraPackages = with pkgs; [
+        hidapi
+      ];
     };
+
     programs.gamescope = {
       enable = true;
       capSysNice = true;
     };
+
+    programs.gamemode.enable = true;
   };
 }
