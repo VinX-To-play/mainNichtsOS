@@ -10,7 +10,7 @@ let
   staticFiles = fetchGit {
         url = "git@github.com:VinX-To-play/elin-webpage.git";
         ref = "main";
-        rev = "d6b7eb7e519a47e22649e2f5ed7250f2375ab1a9";
+        rev = "403ee6973a5b6a0f79c9921e8f64b107c1287358";
         lfs = true;
     };
 in
