@@ -8,6 +8,7 @@
       base
       nichtsos-main
       Desktop
+      greetd
       amd
       gaming
       cpp
@@ -50,6 +51,8 @@
 	}];
       };
     };
+
+    programs.steam.gamescopeSession.args = ["-O" "DP-1" ];
 
     system.stateVersion = "23.11";
 
