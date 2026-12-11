@@ -13,7 +13,6 @@
       cpp
       ts-js
       vr
-      docker
       logitech-mouse
       openssh
    ] ++ [
@@ -55,6 +54,9 @@
     programs.steam.gamescopeSession.args = ["-O" "DP-1" ];
 
     system.stateVersion = "23.11";
+
+    virtualisation.docker.enable = true;
+    users.users.vincentl.extraGroups = [ "docker" ];
 
 
     environment.systemPackages = with pkgs; [
