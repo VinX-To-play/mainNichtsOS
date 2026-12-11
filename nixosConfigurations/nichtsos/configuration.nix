@@ -8,12 +8,12 @@
       base
       nichtsos-main
       Desktop
-      greetd
       amd
       gaming
       cpp
       ts-js
       vr
+      docker
       logitech-mouse
       openssh
    ] ++ [
